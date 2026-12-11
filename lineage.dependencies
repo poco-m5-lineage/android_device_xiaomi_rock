@@ -1,0 +1,22 @@
+[
+  {
+    "repository": "android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi"
+  },
+  {
+    "repository": "android_kernel_xiaomi_rock",
+    "target_path": "kernel/xiaomi/rock"
+  },
+  {
+    "repository": "android_vendor_xiaomi_rock",
+    "target_path": "vendor/xiaomi/rock"
+  },
+  {
+    "repository": "android_device_mediatek_sepolicy_vndr",
+    "target_path": "device/mediatek/sepolicy_vndr"
+  },
+  {
+    "repository": "android_hardware_mediatek",
+    "target_path": "hardware/mediatek"
+  }
+]
