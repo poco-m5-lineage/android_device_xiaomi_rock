@@ -86,7 +86,7 @@ TARGET_KERNEL_CONFIG := \
     vendor/rock.config
 TARGET_MODULE_ALIASES := mali_kbase.ko:mali_kbase_mt6789.ko
 TARGET_DTB_LIST_WILDCARD := mt6789
-TARGET_KERNEL_CLANG_PATH := $(BUILD_TOP)/prebuilts/clang/kernel/linux-x86/clang-r416183b
+TARGET_KERNEL_CLANG_PATH := $(abspath prebuilts/clang/kernel/linux-x86/clang-r416183b)
 
 
 # Kernel modules
