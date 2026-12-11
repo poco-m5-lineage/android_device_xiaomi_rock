@@ -347,6 +347,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek \
     hardware/mediatek/libmtkperf_client \
     hardware/xiaomi \
+    hardware/lineage/compat \
     hardware/google/interfaces \
     hardware/google/pixel
 
