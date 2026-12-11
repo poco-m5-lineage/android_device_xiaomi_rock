@@ -87,6 +87,9 @@ TARGET_KERNEL_CONFIG := \
 TARGET_MODULE_ALIASES := mali_kbase.ko:mali_kbase_mt6789.ko
 TARGET_DTB_LIST_WILDCARD := mt6789
 
+# Prune test trees from Soong scan to fit analysis in build machine RAM
+PRODUCT_SOURCE_ROOT_DIRS += -cts -test
+
 # Kernel modules
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/configs/modules.load))
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/configs/modules.load.vendor_ramdisk))
