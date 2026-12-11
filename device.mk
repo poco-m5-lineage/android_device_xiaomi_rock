@@ -351,6 +351,9 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel
 
+# Prune test trees from Soong scan to fit analysis in build machine RAM
+PRODUCT_SOURCE_ROOT_DIRS += -cts -test
+
 # Shipping API Level
 PRODUCT_SHIPPING_API_LEVEL := 31
 
