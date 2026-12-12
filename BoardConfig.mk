@@ -88,6 +88,7 @@ TARGET_MODULE_ALIASES := mali_kbase.ko:mali_kbase_mt6789.ko
 TARGET_DTB_LIST_WILDCARD := mt6789
 TARGET_KERNEL_CLANG_PATH := $(abspath prebuilts/clang/kernel/linux-x86/clang-r416183b)
 KERNEL_CROSS_COMPILE := CROSS_COMPILE=aarch64-linux-gnu-
+TARGET_KERNEL_ADDITIONAL_FLAGS := BUILD_TARGET_PRODUCT=rock
 
 
 # Kernel modules
