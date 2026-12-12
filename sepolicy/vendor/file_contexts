@@ -11,9 +11,6 @@
 # Power
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power-service\.pixel-libperfmgr u:object_r:hal_power_default_exec:s0
 
-# NFC
-/dev/nq-nci u:object_r:nfc_device:s0
-
 # Sensors
 /vendor/bin/hw/android\.hardware\.sensors-service\.xiaomi-multihal u:object_r:hal_sensors_default_exec:s0
 
@@ -29,6 +26,3 @@
 
 # Sysfs audio vmax
 /sys/devices/platform/soc/1101a000\.i2c/i2c-6/6-0058/vmax u:object_r:sysfs_audio_vmax:s0
-
-# Label device node of tee_device
-/dev/tee0 u:object_r:tee_device:s0
