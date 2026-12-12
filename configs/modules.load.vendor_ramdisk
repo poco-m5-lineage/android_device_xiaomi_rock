@@ -61,6 +61,9 @@ mt6577_auxadc.ko
 mt6375-adc.ko
 mt6375-auxadc.ko
 mtk_panel_ext.ko
+nt36672c.ko
+ft8722.ko
+xiaomi.ko
 panel-bias-l19a.ko
 lm3697_bl.ko
 ktd3136_bl.ko
