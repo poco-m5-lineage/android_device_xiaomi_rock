@@ -54,6 +54,9 @@ mtk_iommu.ko
 iommu_test.ko
 mtk_mm_heap.ko
 system_heap.ko
+mtk_slbc.ko
+vcp.ko
+vcp_status.ko
 mtk-cmdq-drv-ext.ko
 cmdq-platform-mt6789.ko
 cmdq_helper_inf.ko
