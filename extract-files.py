@@ -52,9 +52,19 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
 
+def lib_fixup_mtk_mnl(lib: str, partition: str, *args, **kwargs):
+    return 'libmnl_mtk' if partition == 'vendor' else None
+
+
+def lib_fixup_mtk_formatter(lib: str, partition: str, *args, **kwargs):
+    return 'libformatter_mtk' if partition == 'vendor' else None
+
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     ('vendor.mediatek.hardware.videotelephony@1.0',): lib_fixup_vendor_suffix,
+    ('libmnl',): lib_fixup_mtk_mnl,
+    ('libformatter',): lib_fixup_mtk_formatter,
 }
 
 blob_fixups: blob_fixups_user_type = {
