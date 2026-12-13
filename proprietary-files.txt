@@ -1393,13 +1393,13 @@ vendor/etc/init/fuelgauged_init.rc
 vendor/etc/init/fuelgauged_nvram_init.rc
 vendor/etc/init/nvram_daemon.rc
 vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc
-vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so
+vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so;DISABLE_CHECKELF
 vendor/lib64/libconnfem.so
 vendor/lib64/libcustom_nvram.so
 vendor/lib64/libfgauge_gm30.so
 vendor/lib64/libfile_op.so
 vendor/lib64/libhwm.so
-vendor/lib64/libnvram.so
+vendor/lib64/libnvram.so;DISABLE_CHECKELF
 vendor/lib64/libnvram_sec.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so
 vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so
@@ -1474,7 +1474,7 @@ vendor/lib64/libmtkutils.so
 vendor/lib64/libratconfig.so
 vendor/lib64/librilfusion.so
 vendor/lib64/libstorage_otp.so
-vendor/lib64/libsysenv.so
+vendor/lib64/libsysenv.so;DISABLE_CHECKELF
 vendor/lib64/libtrm.so
 vendor/lib64/libverno.so
 vendor/lib64/libvia-ril.so
